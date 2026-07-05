@@ -1,0 +1,203 @@
+/* General Dashboard Container */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #282c34;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden; /* Prevent scrolling */
+}
+
+/* Dashboard Header */
+.dashboard-container-h1 {
+  color: white;
+}
+
+/* Main Content Layout */
+.dashboard-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px; /* Adjust width as needed */
+  gap: 20px; /* Space between sections */
+}
+
+/* Add Product Section */
+.add-product {
+  width: 40%; /* Both containers have the same width */
+  height: 370px; /* Fixed height for both containers */
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Hide overflow to prevent scrollbars */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Error Message Container */
+.error-container {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 10px; /* Space above the button */
+}
+
+.add-product label {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 8px;
+  width: 80%;
+  display: block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.add-product .input-field {
+  font-size: 1rem;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: #fafafa;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-product .input-field::placeholder {
+  color: #aaa;
+}
+
+.add-product .input-field:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(38, 143, 255, 0.3);
+}
+
+.add-product .error {
+  color: red;
+  font-size: 0.875rem;
+}
+
+.add-product .add-product-button {
+  font-size: 1rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  background-image: linear-gradient(325deg, hsla(217, 100%, 56%, 1) 0%, hsla(194, 100%, 69%, 1) 55%, hsla(217, 100%, 56%, 1) 90%);
+  background-size: 280% auto;
+  transition: background-position 0.8s ease, box-shadow 0.8s ease;
+}
+
+.add-product .add-product-button:hover {
+  background-position: right top;
+}
+
+.add-product .add-product-button:focus, .add-product .add-product-button:active {
+  outline: none;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 6px hsla(217, 100%, 56%, 1);
+}
+/* Table Container */
+.table-container {
+  width: 50%; /* Both containers have the same width */
+  height: 370px; /* Fixed height for both containers */
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: absolute; /* Position relative to the parent */
+  right: 15px; /* Align to the right */
+  overflow: hidden; /* Hide overflow to prevent scrollbars */
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Lets Enable vertical and horizontal scrolling inside the table */
+.table-container .table-wrapper {
+  overflow-y: auto; /* Enable vertical scrolling */
+  overflow-x: auto; /* Enable horizontal scrolling */
+  max-height: 100%; /* Ensuring the wrapper takes full height */
+}
+
+/* Invoice Table */
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+/* Table Header */
+.table-container th {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: aquamarine;
+}
+
+/* Table Data Cells */
+.table-container td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Button Styling */
+.table-container .remove-product-button {
+  padding: 8px 16px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.table-container .remove-product-button:hover {
+  background-color: #bf081a;
+}
+
+/* Button Container for Aligning Actions */
+.table-container .button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+}
+
+
+/* Invoice Button */
+.invoice-button {
+  margin-top: 20px;
+  font-size: 1rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  background-image: linear-gradient(325deg, hsla(217, 100%, 56%, 1) 0%, hsla(194, 100%, 69%, 1) 55%, hsla(217, 100%, 56%, 1) 90%);
+  background-size: 280% auto;
+  transition: background-position 0.8s ease, box-shadow 0.8s ease;
+}
+
+.invoice-button:hover {
+  background-position: right top;
+}
+
+.invoice-button:focus, .invoice-button:active {
+  outline: none;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 6px hsla(217, 100%, 56%, 1);
+}

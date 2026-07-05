@@ -1,0 +1,268 @@
+.invoice-container {
+    max-width: 800px;
+    margin: 20px auto; /* Added margin to create space around the invoice */
+    background-color: #f7f4ed;
+    padding: 30px; /* Increased padding to create space inside the container */
+    font-family: 'Times New Roman', serif;
+    color: #4b2e0f;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* -------------------------            Invoice css     ---------------------- */
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.company-logo img {
+    width: 150px;
+    margin-left: 10%;
+}
+
+.invoice-title h1 {
+    font-size: 4rem;
+    color: #4b2e0f;
+    text-decoration: none; /* Remove the default underline */
+    position: relative;
+}
+
+.invoice-title h1::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: -5px; /* Adjust based on font size */
+    width: 100%;
+    border-bottom: 3px solid #4b2e0f; /* Adjust thickness */
+    border-bottom: 3px double #4b2e0f; /* Create a double underline effect */
+}
+
+
+.invoice-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.invoice-to,
+.invoice-details {
+    width: 45%;
+    font-size: 16px;
+}
+
+/* -------------------------            Table css     ---------------------- */
+.invoice-generation-table-container {
+    width: 95%;  /* Reduced width to give extra space around the table */
+    margin: 30px auto; /* Added margin to create space above and below the table */
+    background-color: #ffffff;
+    padding: 20px;
+    font-family: 'Times New Roman', serif;
+    color: #4b2e0f;
+    border-radius: 10px; /* Added slight rounding for a polished look */
+}
+
+.invoice-generation-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.invoice-generation-table th,
+.invoice-generation-table td {
+    border: 1px solid #4b2e0f;
+    padding: 15px; /* Increased padding for a more spacious table layout */
+    text-align: left;
+}
+
+.invoice-generation-table th {
+    background-color: #f7f4ed;
+    color: #4b2e0f;
+    font-weight: bold;
+}
+/* -------------------------            Footer css     ---------------------- */
+.invoice-payment {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px; /* Increased margin to create more space above the payment section */
+    background-color: #ffffff;
+    padding: 30px; /* Increased padding for a roomier layout */
+    border: 1px solid #4b2e0f;
+    border-radius: 10px; /* Rounded corners to match the table container */
+}
+
+.payment-details,
+.totals {
+    width: 45%;
+}
+
+.payment-details p,
+.totals p {
+    margin: 10px 0; /* Added spacing between payment details lines */
+}
+.invoice-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #4b2e0f; /* Added top border for separation */
+}
+
+.thank-you {
+    text-align: left;
+    font-size: 50px;
+    color: #4b2e0f;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.company-details {
+    text-align: right;
+    font-size: 16px;
+}
+
+.invoice-terms {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 12px;
+    color: #4b2e0f;
+}
+/* ------------------------- New Styles ---------------------- */
+/* Add spacing and alignment to form controls within the invoice component */
+.invoice-controls-container {
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #4b2e0f;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 820px;
+    position: sticky;
+    top: 0; /* Sticks to the top of the viewport */
+    z-index: 10; /* Ensure it stays on top of other elements */
+}
+
+/* Add margin-bottom to ensure content below isn't covered when sticky */
+.invoice-controls-container + .invoice-container {
+    margin-top: 20px;
+}
+
+.paper-size-selector {
+    margin-bottom: 15px;
+}
+
+/* Style the legend of the fieldset within the invoice component */
+.invoice-controls-container legend {
+    font-size: 1.5rem;
+    color: #4b2e0f;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* Adjust margins for mobile responsiveness */
+@media (max-width: 768px) {
+    .invoice-container {
+        padding: 20px;
+    }
+
+    .company-logo img {
+        width: 100px;
+    }
+
+    .thank-you {
+        font-size: 40px;
+    }
+
+    .invoice-generation-table th,
+    .invoice-generation-table td {
+        padding: 10px;
+    }
+}
+/* ------------------------- New Styles ---------------------- */
+/* Add spacing and alignment to form controls within the invoice component */
+.invoice-controls-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #4b2e0f;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 820px;
+    position: sticky;
+    top: 0; /* Sticks to the top of the viewport */
+    z-index: 10; /* Ensure it stays on top of other elements */
+}
+
+/* Add margin-bottom to ensure content below isn't covered when sticky */
+.invoice-controls-container + .invoice-container {
+    margin-top: 20px;
+}
+
+/* Style the legend of the fieldset within the invoice component */
+.invoice-controls-container legend {
+    font-size: 1.5rem;
+    color: #4b2e0f;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* Add margin-bottom to the paper size selector */
+.paper-size-selector {
+    margin-bottom: 15px;
+}
+
+/* Style for the paper size dropdown */
+.paper-size-selector select {
+    padding: 8px;
+    border: 1px solid #4b2e0f;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+
+/* Style for the generate invoice button */
+.generate-invoice-button button {
+    padding: 12px 20px;
+    background-color: #4b2e0f;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.generate-invoice-button button:hover {
+    background-color: #3a1d0b;
+    transform: scale(1.05);
+}
+
+.generate-invoice-button button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(75, 46, 15, 0.5);
+}
+
+/* Adjust margins for mobile responsiveness */
+@media (max-width: 768px) {
+    .invoice-container {
+        padding: 20px;
+    }
+
+    .company-logo img {
+        width: 100px;
+    }
+
+    .thank-you {
+        font-size: 40px;
+    }
+
+    .invoice-generation-table th,
+    .invoice-generation-table td {
+        padding: 10px;
+    }
+}

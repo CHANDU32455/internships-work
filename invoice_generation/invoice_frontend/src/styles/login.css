@@ -1,0 +1,136 @@
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1e3a2f; /* Dark greenish background */
+    color: #000000; /* Ensure the text color is consistent */
+    position: relative;
+}
+
+.login-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff; /* White background */
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.1); /* Slightly stronger shadow for better emphasis */
+    width: 400px; /* Increased width for better layout */
+    text-align: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.login-form label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align items to the start (left) */
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 500;
+    position: relative;
+    color: #333333; /* Darker text color for labels */
+}
+
+.inputContainer {
+    position: relative;
+    width: 100%;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 18%; /* More space between the icon and the border */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999999; /* Lighter color for the icons */
+    font-size: 1.2rem;
+}
+
+.inputField {
+    width: 75%;
+    height: 45px; /* Slightly taller input fields */
+    background-color: #ffffff; /* White background for input */
+    border: 2px solid #b0b0b0; /* Lighter border color */
+    border-radius: 30px;
+    padding-left: 50px; /* Adjusted for icon space */
+    padding-right: 15px;
+    color: #333333; /* Darker text color */
+    font-size: 1rem; 
+    font-weight: 500;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.inputField:focus {
+    border-color: #2e8b57; /* Border color changes on focus */
+    outline: none;
+}
+
+.login-button {
+    position: relative;
+    width: 90%;
+    border: none; /* Removed border */
+    background-color: #2e8b57; /* Greenish background */
+    height: 40px;
+    color: white;
+    font-size: 1rem; /* Increased font size */
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    margin: 10px 0;
+    cursor: pointer;
+    overflow: hidden;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.login-button:hover {
+    background-color: #276b46; /* Darker green on hover */
+}
+
+.login-button::after {
+    content: "";
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.253);
+    height: 100%;
+    width: 150px;
+    top: 0;
+    left: -200px;
+    border-bottom-right-radius: 100px;
+    border-top-left-radius: 100px;
+    filter: blur(10px);
+    transition: transform 0.5s;
+}
+
+.login-button:hover::after {
+    transform: translateX(600px);
+    transition: transform 0.5s;
+}
+.signup-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: rgb(26, 22, 22);
+    margin-top: 15px;
+}
+
+.signup-button {
+    font-size: 0.9rem; /* Increased font size for consistency */
+    font-weight: 500;
+    background-color: #2e2e2e;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: background-color 0.3s;}     
+.signup-button:hover {
+    background-color:rgb(73, 65, 65) ;
+}

@@ -1,0 +1,62 @@
+/* Overlay to center the message box */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent background */
+    z-index: 20; /* keep it on top */
+}
+
+/* Message box styling */
+.message-box {
+    width: 400px;
+    padding: 20px;
+    background-color: #fff; /* white background */
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* cool shadow effect */
+    text-align: center;
+    position: relative;
+    animation: slideDown 0.3s ease-in-out; /* smooth slide-down animation */
+}
+
+/* Text styling */
+.message-box p {
+    font-size: 20px;
+    color: #333;
+    margin: 0;
+    padding: 20px 0;
+}
+
+/* Close button styling */
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+}
+
+.close-button:hover {
+    color: #ff0000; /* color change on hover */
+}
+
+/* Slide down animation */
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

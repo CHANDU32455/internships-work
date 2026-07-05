@@ -1,0 +1,374 @@
+/* Invoice Page Container */
+.invoice-page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  background-image: linear-gradient(109.6deg, rgba(254, 253, 205, 1) 11.2%, rgba(163, 230, 255, 1) 91.1%);
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  scrollbar-width: none;
+  /* these lines donot allow page to move at any cost,.. */
+  position: fixed;
+  /* Fix the container to the screen */
+  top: 0;
+  /* Align to the top of the viewport */
+  left: 0;
+  /* Align to the left of the viewport */
+  width: 100%;
+  /* Ensure it covers the full width */
+}
+
+/* --------------------------  User Details Form Container  -------------------------- */
+.userdetails-form-container {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  display: flex;
+  flex-direction: column;
+  width: 365px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* User Details Form Group */
+.userdetails-form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+/* User Details Form Labels */
+.userdetails-form-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: calc(50% - 150px);
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  width: 80%;
+}
+
+/* User Details Form Inputs */
+.userdetails-form-input {
+  font-size: 1rem;
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: #fafafa;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin: 0 auto;
+}
+
+/* Input Placeholder */
+.userdetails-form-input::placeholder {
+  color: #aaa;
+}
+
+/* Input Focus */
+.userdetails-form-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(38, 143, 255, 0.25);
+}
+
+/* ----------------------- Invoice Form Container ----------------------------*/
+.invoice-form-container {
+  position: absolute;
+  bottom: 60px;
+  left: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 350px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+}
+
+/* Invoice Title */
+.invoice-component-container-h1 {
+  color: #282c34;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Form Group */
+.invoice-form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Form Labels */
+.invoice-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: calc(50% - 175px);
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 8px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 500;
+  width: 80%;
+  max-width: 400px;
+}
+
+/* Form Inputs */
+.invoice-input {
+  font-size: 1rem;
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: #fafafa;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin: 0 auto;
+}
+
+/* Input Placeholder */
+.invoice-input::placeholder {
+  color: #aaa;
+}
+
+/* Input Focus */
+.invoice-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(38, 143, 255, 0.25);
+}
+
+/* Select Container */
+.invoice-select-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  margin-bottom: 15px;
+}
+
+/* ------------------- invoice summary  -------------------*/
+.invoice-summary {
+  display: flex;
+  justify-content: space-between;
+  width: 66%;
+  height: 110px;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.invoice-summary-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.invoice-summary-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.invoice-item {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.invoice-item.discount {
+  margin-top: 5%;
+  color: #dc3545;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.invoice-item.discount label {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.invoice-item.final-amount {
+  color: #28a745;
+  font-size: 2rem;
+  font-weight: bold;
+  position: relative;
+}
+
+.invoice-item.final-amount label {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+/* ---------------- Error Messages  ----------------*/
+.invoice-error {
+  color: red;
+  margin-top: 10px;
+  font-size: 0.875rem;
+}
+
+/* ---------------  Buttons  ----------------- */
+/* Generate PDF Button */
+.invoice-generate-button {
+  position: absolute;
+  bottom: 0;
+  left: 5%;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  /* "to left" / "to right" - affects initial color */
+  background: linear-gradient(to left, rgb(0, 49, 117) 50%, rgb(0, 111, 11) 50%) right;
+  background-size: 200%;
+  transition: .3s ease-out;
+}
+
+.invoice-generate-button:hover {
+  background-position: left;
+  transform: scale(1.05);   /* Slightly enlarge the button on hover */
+}
+
+/* -----------------------  Table Container  ----------------------- */
+.invoice-content {
+  width: 67.5%;
+  height: 420px;
+  /* Fixed height */
+  background-color: #fff;
+  /* White background for table container */
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  /* Hide any overflowing content */
+  position: absolute;
+  /* Position relative to the parent */
+  bottom: 5px;
+  /* Align to the bottom */
+  right: 0;
+  /* Align to the right */
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* Hide scrollbars but keep scroll functionality */
+.invoice-content::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, and Opera */
+}
+
+/* Invoice Table Container */
+.invoice-table-container {
+  width: 100%;
+  overflow-y: auto;
+  /* Enable vertical scrolling for the table body */
+  height: 100%;
+  /* Take full height of the parent */
+  position: relative;
+  /* Required for the table header to be fixed */
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  position: relative;
+}
+
+.invoice-th {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  position: sticky;
+  /* Fix the header */
+  top: 0;
+  /* Position the header at the top */
+  z-index: 2;
+  /* Ensure the header stays above other content */
+  background-color: aquamarine;
+}
+
+.invoice-td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Container for buttons in table cell */
+.invoice-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+}
+
+/* Remove Button in Table */
+.invoice-table-removebutton {
+  background-color: #dc3545;
+  color: #fff;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.3s ease;
+}
+
+.invoice-table-removebutton:hover {
+  background-color: #bf081a;
+}
+
+/* Edit Button in Table */
+.invoice-table-editbutton {
+  background-color: #007bff;
+  color: #fff;
+  padding: 5px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.3s ease;
+}
+
+.invoice-table-editbutton:hover {
+  background-color: #0069d9;
+}
+
+/* Total Amount */
+.invoice-total-amount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-top: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}

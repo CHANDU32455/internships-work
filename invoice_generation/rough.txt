@@ -1,0 +1,43 @@
+react-router-dom
+react-select
+npm install @fortawesome/react-fontawesome @fortawesome/free-solid-svg-icons
+npm install jspdf jspdf-autotable
+
+
+cd new
+ ./env/scripts/activate
+ cd new
+ cd invoice_frontend
+ npm start
+
+
+ ./env/scripts/activate
+ cd new
+ python app.py
+
+
+
+git init
+git remote add origin https://github.com/CHANDU32455/cert_generation.git
+git checkout -b reactFrontend_invoice
+git add .
+git commit -m "Initial commit: Add React frontend code"
+git push -u origin reactFrontend_invoice
+
+
+git add rough.txt
+git commit -m "Update rough.txt with latest changes"
+git push
+
+
+sample gstins....
+
+27AAECS1234F1ZV
+07AAECS1234F1ZV
+19AAECS1234F1ZV
+
+sample pans...
+
+ABCDE1234F
+XYZPD1234G
+ABCPQ5678R

@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.home-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #282c34;
+    color: white;
+    text-align: left;
+}
+.home-container .navbar {
+    background-color: #1abc9c;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home-container .logo-container {
+    display: flex;
+    align-items: center;
+    overflow: auto;    
+}
+
+.home-container .logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.home-container .logo-text {
+    font-size: 1.5em;
+    color: white;
+}
+
+.home-container .nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.home-container .nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 10px;
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition */
+}
+
+.home-container .nav-link:hover {
+    background-color: #16a085; /* Darker green background on hover */
+    color: #fff; /* White text color on hover */
+}
+
+
+.home-container .main-content {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+}
+
+.home-container .left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+.home-container .main-heading {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.home-container .content {
+    max-width: 600px;
+    font-size: 1.3em;
+}
+
+.home-container .right-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding-left: 20px; /* Add padding for spacing */
+    margin-right: 50px;
+}
+
+.home-container .button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Increase gap for better spacing */
+    margin-top: 20px;
+}
+.home-container .link-button {
+    padding: 15px 30px; /* Increased padding for better button size */
+    background-color: #1abc9c; /* Green background */
+    border: none;
+    border-radius: 10px; /* Rounded corners */
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: center;
+    width: 200px; /* Increased width for better button size */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transition */
+}
+
+.home-container .link-button:hover {
+    background-color: #16a085; /* Darker green on hover */
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+}

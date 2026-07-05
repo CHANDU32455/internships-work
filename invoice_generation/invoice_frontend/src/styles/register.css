@@ -1,0 +1,216 @@
+/* src/styles/signup.css */
+.register-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #282c34; /* Dark greenish background */
+    color: #333;
+    padding: 20px; /* Padding to ensure content isn't too close to edges */
+    box-sizing: border-box;
+    overflow-y: auto; /* Allow scrolling if content overflows */
+    position: relative; /* Allows absolute positioning inside */
+}
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #2e8b57; /* Dark green for visibility */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Round button */
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 40px; /* Center text vertically */
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-button:hover {
+    background-color: #1c6d3f; /* Darker green on hover */
+}
+
+.register-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(176,229,208,1) 42%, rgba(92,202,238,0.41) 93.6% );
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px; /* Adjusted max-width for form container */
+    text-align: center;
+    margin-top: 60px; /* Space from the top */
+    position: relative;
+    overflow: auto; /* Allow scroll if content overflows */
+}
+
+.heading {
+    font-size: 2.5rem;
+    color: #2e8b57; /* Dark green for heading */
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* Increased gap between fields */
+    width: 100%;
+}
+.reg-labels {
+    display: block; /* Ensure the label takes up the full width */
+    text-align: left; /* Align text to the left */
+    margin-bottom: 8px; /* Add some space between the label and input field */
+    font-size: 0.9rem; /* Adjust the font size */
+    font-weight: 600; /* Make the text slightly bolder */
+    color: #333; /* Dark color for the label */
+    padding-left: 35px; /* Add padding to match the input field's padding */
+}
+
+.input-container {
+    width: 100%;
+}
+
+.input-field {
+    width: calc(100% - 50px);
+    height: 50px; /* Adjusted height for better visibility */
+    background-color: white;
+    border: 1.5px solid #c2c2c2; /* Light grey border */
+    border-radius: 10em;
+    padding-left: 15px;
+    color: black;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #2e8b57; /* Green border on focus */
+    box-shadow: 0 0 8px rgba(46, 139, 87, 0.5); /* Green glow effect on focus */
+}
+
+.input-field::placeholder {
+    color: rgb(80, 80, 80);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.input-field:focus::placeholder {
+    color: grey; /* Grey placeholder on focus */
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.input-field {
+    width: calc(100% - 50px); /* Adjust width to make room for the icon */
+    height: 50px;
+    background-color: white;
+    border: 1.5px solid #c2c2c2;
+    border-radius: 10em;
+    padding-left: 15px;
+    padding-right: 50px; /* Space for the icon */
+    color: black;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #2e8b57;
+    box-shadow: 0 0 8px rgba(46, 139, 87, 0.5);
+}
+
+.input-field::placeholder {
+    color: rgb(80, 80, 80);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.input-field:focus::placeholder {
+    color: grey;
+}
+
+.lookicon {
+    position: absolute;
+    top: 50%;
+    right: 10%; /* Position the icon 15px from the right edge */
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1.5rem; /* Adjust as needed */
+    color: #333;
+}
+
+.password-container .input-field {
+    padding-right: 50px; /* Ensure there is space for the icon */
+
+}
+input[type=password]::-ms-reveal,
+input[type=password]::-ms-clear {
+  display: none;
+}
+
+.submit-button {
+    position: relative;
+    display: inline-block;
+    padding: 15px 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    background: linear-gradient(109.6deg, rgba(61, 245, 167, 1) 11.2%, rgba(9, 111, 224, 1) 91.1%);
+    border: none; /* Remove border */
+    border-radius: 10em;
+    color: white; /* Text color should be white for better contrast */
+    font-size: 18px;
+    font-weight: bold;
+    height: 50px;
+    width: calc(100% - 20px);
+    cursor: pointer;
+    overflow: hidden;
+    transition: background-position 0.5s ease, transform 0.3s ease; /* Smooth transition */
+    background-size: 200% 100%; /* Extend background size */
+    background-position: 0% 0%; /* Initial position */
+}
+
+.submit-button:hover {
+    background-position: 100% 0%; /* Move gradient position to right on hover */
+    transform: scale(1.003); /* Slightly scale up on hover for effect */
+}
+
+.submit-button:active {
+    transform: scale(0.9);
+}
+
+.login-text{
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: black;
+    margin-top: 15px;
+}
+
+.login-button {
+    font-size: 0.7rem;
+    font-weight: 500;
+    background-color: #2e2e2e;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
